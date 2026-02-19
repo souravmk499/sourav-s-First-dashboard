@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Launcher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 10px;
+            border: 2px solid #e50914;
+        }
+        h1 {
+            color: #e50914;
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: #e50914;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        .button:hover {
+            background: #f40612;
+        }
+        .info {
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>NETFLIX</h1>
+        <div class="message">
+            <p>Make sure the development server is running!</p>
+            <p>Run: <code style="background: #333; padding: 5px 10px; border-radius: 3px;">npm run dev</code></p>
+        </div>
+        <a href="http://localhost:3000" class="button" target="_blank">Open Netflix Dashboard</a>
+        <div class="info">
+            <p>If the server is not running, use the <strong>START NETFLIX.bat</strong> file instead.</p>
+        </div>
+    </div>
+</body>
+</html>
